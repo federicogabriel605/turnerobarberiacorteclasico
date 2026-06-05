@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Corte Clásico",
+    "precio": 15000,
+    "duracion": 40,
+    "categoria": "Cortes"
+  },
+  {
+    "id": 2,
+    "nombre": "Fade",
+    "precio": 18000,
+    "duracion": 50,
+    "categoria": "Cortes"
+  },
+  {
+    "id": 3,
+    "nombre": "Barba",
+    "precio": 10000,
+    "duracion": 30,
+    "categoria": "Barba"
+  },
+  {
+    "id": 4,
+    "nombre": "Combo Corte + Barba",
+    "precio": 25000,
+    "duracion": 70,
+    "categoria": "Combo"
+  }
+]

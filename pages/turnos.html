@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corte Clasico</title>
+    
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    
+    <script defer src="../js/turnos.js"></script>
+    
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    <header>
+
+        <nav class="navbar navbar-expand-lg fondo-nav navbar-dark ">
+  <div class="container-fluid">
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      
+    
+        <div class="navbar-nav mx-auto color">
+        <a class="nav-link" href="../index.html">Inicio</a>
+        <a class="nav-link" href="./pages/formulario.html">Registrate</a>
+        
+        
+    </div>
+    </div>
+  </div>
+</nav>
+
+    </header>
+   
+<main class="contenedor-turnos">
+
+    <section class="formulario-turnos">
+
+        <h1>Reserva tu Turno</h1>
+
+        <!-- CLIENTE -->
+        <div class="grupo-formulario">
+            <label for="nombre">Nombre del cliente</label>
+
+            <input 
+                type="text" 
+                id="nombre"
+                placeholder="Ingresa tu nombre"
+            >
+        </div>
+
+        <!-- SERVICIO -->
+        <div class="grupo-formulario">
+
+            <label for="servicio">
+                Seleccionar servicio
+            </label>
+
+            <select id="servicio">
+
+                <option value="">
+                    Selecciona un servicio
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- BARBERO -->
+        <div class="grupo-formulario">
+
+            <label for="barbero">
+                Seleccionar barbero
+            </label>
+
+            <select id="barbero">
+
+                <option value="">
+                    Selecciona un barbero
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- FECHA -->
+        <div class="grupo-formulario">
+
+            <label for="fecha">
+                Selecciona una fecha
+            </label>
+
+            <input type="date" id="fecha">
+
+        </div>
+
+        <!-- HORARIOS -->
+        <div class="grupo-formulario">
+
+            <label for="horario">
+                Horarios disponibles
+            </label>
+
+            <select id="hora">
+
+                <option value="">
+                    Selecciona un horario
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- BOTON -->
+        <button id="btnReservar" class="btn-reservar">
+
+           <h2>Confirmar Turno</h2> 
+        </button>
+
+        <div id="contenedorTurnos" class="mt-4"></div>
+
+    </section>
+
+   
+
+</section>
+
+</main>
+
+  
+   
+ 
+
+    
+
+
+  
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    
+</body>
+
+</html>

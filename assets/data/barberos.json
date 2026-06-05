@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nombre": "Federico",
+    "especialidad": "Fade",
+    "imagen": "../img/barbero1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Lucas",
+    "especialidad": "Barba",
+    "imagen": "../img/barbero2.jpg"
+  }
+]
